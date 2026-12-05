@@ -1,0 +1,138 @@
+{
+  "versao": "1.0.0",
+  "catalogo": {
+    "versao": "1.0.0",
+    "marca": {
+      "logotipo": {
+        "claro": {
+          "svg": "marca/noravis-claro.svg",
+          "png": "marca/noravis-claro.png"
+        },
+        "escuro": {
+          "svg": "marca/noravis-escuro.svg",
+          "png": "marca/noravis-escuro.png"
+        },
+        "preto": {
+          "svg": "marca/noravis-preto.svg",
+          "png": "marca/noravis-preto.png"
+        },
+        "branco": {
+          "svg": "marca/noravis-branco.svg",
+          "png": "marca/noravis-branco.png"
+        }
+      },
+      "simbolo": {
+        "azul": "marca/simbolo-azul.svg",
+        "preto": "marca/simbolo-preto.svg",
+        "branco": "marca/simbolo-branco.svg"
+      },
+      "icone": {
+        "svg": "marca/icone.svg",
+        "ico": "marca/favicon.ico",
+        "png180": "marca/icone-180.png",
+        "png192": "marca/icone-192.png",
+        "png512": "marca/icone-512.png"
+      }
+    },
+    "produtos": {
+      "crm": {
+        "nome": "NORAVIS CRM",
+        "logotipo": {
+          "claro": {
+            "svg": "produtos/crm/logotipo-claro.svg",
+            "png": "produtos/crm/logotipo-claro.png",
+            "proporcao": 3.7129
+          },
+          "escuro": {
+            "svg": "produtos/crm/logotipo-escuro.svg",
+            "png": "produtos/crm/logotipo-escuro.png",
+            "proporcao": 3.7129
+          },
+          "preto": {
+            "svg": "produtos/crm/logotipo-preto.svg",
+            "png": "produtos/crm/logotipo-preto.png",
+            "proporcao": 3.7129
+          },
+          "branco": {
+            "svg": "produtos/crm/logotipo-branco.svg",
+            "png": "produtos/crm/logotipo-branco.png",
+            "proporcao": 3.7129
+          }
+        },
+        "email": {
+          "png": "produtos/crm/email.png",
+          "altura": 40,
+          "largura": 149
+        }
+      },
+      "os": {
+        "nome": "NORAVIS OS",
+        "logotipo": {
+          "claro": {
+            "svg": "produtos/os/logotipo-claro.svg",
+            "png": "produtos/os/logotipo-claro.png",
+            "proporcao": 3.4456
+          },
+          "escuro": {
+            "svg": "produtos/os/logotipo-escuro.svg",
+            "png": "produtos/os/logotipo-escuro.png",
+            "proporcao": 3.4456
+          },
+          "preto": {
+            "svg": "produtos/os/logotipo-preto.svg",
+            "png": "produtos/os/logotipo-preto.png",
+            "proporcao": 3.4456
+          },
+          "branco": {
+            "svg": "produtos/os/logotipo-branco.svg",
+            "png": "produtos/os/logotipo-branco.png",
+            "proporcao": 3.4456
+          }
+        },
+        "email": {
+          "png": "produtos/os/email.png",
+          "altura": 40,
+          "largura": 138
+        }
+      }
+    },
+    "tokens": "marca/tokens.css"
+  },
+  "ficheiros": {
+    "marca/favicon.ico": "9523866227ddbcf929334073bfe747fe223d5400411857b6e9d1ffb482456335",
+    "marca/icone-180.png": "ea184e1ce02072013ea543b42ed8db01610b3847af381544f0da9355e2dfd6d8",
+    "marca/icone-192.png": "41829953fbdde689355df3da437256e3084ef10b407f6a2e72e9d316eed4cdab",
+    "marca/icone-512.png": "23edaf7efcde5e0a21b92061e18ae7e4617bdee9e1fff26e9ba3af1c7e196d34",
+    "marca/icone.svg": "dd9cff6552bd499c601b05b06fb2721de01fcbf54b93599b3749b9b059c6eb2a",
+    "marca/noravis-branco.png": "d9e146d627ec58a837fd9e787cf9921d4bca7853a079e0e54fd8e10b57b28501",
+    "marca/noravis-branco.svg": "477c69346a8100ea77e9c6d0518098ddec0a6902db948616d6eb6ff890d45118",
+    "marca/noravis-claro.png": "006b7ebe2992d9f75867b90a36e79f04410f5bf85e8fb0c40051fc8d32119d6b",
+    "marca/noravis-claro.svg": "6a68f937b9c1fa2b0d1949d97e3dd847ef1b3e153354be8098faa9261ab16df9",
+    "marca/noravis-escuro.png": "d9e146d627ec58a837fd9e787cf9921d4bca7853a079e0e54fd8e10b57b28501",
+    "marca/noravis-escuro.svg": "477c69346a8100ea77e9c6d0518098ddec0a6902db948616d6eb6ff890d45118",
+    "marca/noravis-preto.png": "faacae7ec23b74de6d0e8a4f74b39d2d3fac969c4fd913227ddea8b40730e43f",
+    "marca/noravis-preto.svg": "e64ad94ef731829992971b344316592bc4d300d37be72e7ba5a69f3dc0a07f65",
+    "marca/simbolo-azul.svg": "6640acbd2d85f96d02bb3a5b3f71e4816317717c76679f87e19a578860496198",
+    "marca/simbolo-branco.svg": "7347b16e4cbc9b4f6c7cfe2c34bfd64c17eb6a33a832d5b7516a9214cf7acad6",
+    "marca/simbolo-preto.svg": "00e3fb3bbe8bc22bb1d6cc163072c05e73922f34330fdb5d3bdb6ae7f96f8d25",
+    "marca/tokens.css": "153372cb1a1cefb13e88597492633cd47688229d0623e277edde4cde38237fe5",
+    "produtos/crm/email.png": "81506fd47c7e8568d0d2bf442839acd9e4d9b39b8494169017dbddd20165e24d",
+    "produtos/crm/logotipo-branco.png": "a6b52e4244528d4daf4c9ebd9b3803566f4d6074eb9d52a6a74e67346d630464",
+    "produtos/crm/logotipo-branco.svg": "dc1a5c57f8ea84d1bfade72da30b4a6756650a176b7dbaa5926db649e59d7817",
+    "produtos/crm/logotipo-claro.png": "81efc10e3014b0e1da91230f4568d78f8f5bbd361e68bfe283055fa345fe77c0",
+    "produtos/crm/logotipo-claro.svg": "2bda680db398afcb1cfbeab7eecc014c7746d598e4c98fd54affc3f3c9f9c606",
+    "produtos/crm/logotipo-escuro.png": "d75f4ec96514bd357ddd9477f652946b18ebc2341bcca7633b0897b30a45d0b1",
+    "produtos/crm/logotipo-escuro.svg": "56da62579cdc16d37a803066ef69e7d8ca9ea23282b5a8308adf55241674bd3a",
+    "produtos/crm/logotipo-preto.png": "eeed76132201c93db21c744605fc734afeba8009b9670b5f90fc685d3472f10c",
+    "produtos/crm/logotipo-preto.svg": "f8f2aa4cbd73480af67da7ffc0062e6eea52b780d7dd3cd3e92ffcd6b3022ee8",
+    "produtos/os/email.png": "4427a31b9ce76ff043e1bad71369fe1cb33cd71e7d1b7b0b13791ceba034962c",
+    "produtos/os/logotipo-branco.png": "887ab19c93ebaeb42451f90b03623395aa06649ff81a0dc71d8d2b77a45a9e0c",
+    "produtos/os/logotipo-branco.svg": "cdfb9fe280573f71ae1eb50ad9f4aea6ab66250bea62df00d8804aa8e375473a",
+    "produtos/os/logotipo-claro.png": "c47bc8cc3fce3785265bf4e51d430508728aeb6a8551dec406ec2bee05a49e1f",
+    "produtos/os/logotipo-claro.svg": "2821f1ce9a64ecfa7ca5840870f95d23ab9d1fec447ac55e6715a5e1be6c209e",
+    "produtos/os/logotipo-escuro.png": "7f114f56127df43e74fef5aafda8eba51efc0ce7818bf3ff91ffdbbc45cbb483",
+    "produtos/os/logotipo-escuro.svg": "d20190542b80e3b30d5e88bff9bededba53180ec0fc60aca55b2de936c8eed2e",
+    "produtos/os/logotipo-preto.png": "dff1ce9db17d5150dca0df748fbfe3010231400cb363618751726915b438e8d2",
+    "produtos/os/logotipo-preto.svg": "68ca21931cb8a584f5ce28c6f468c64350d31746a5dd960d82a42dd194c0ccfc"
+  }
+}

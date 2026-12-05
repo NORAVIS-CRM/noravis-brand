@@ -1,0 +1,27 @@
+# Marca NORAVIS
+
+> Manual e ficheiros oficiais da marca NORAVIS e dos produtos NORAVIS CRM, NORAVIS OS. Versão 1.0.0.
+
+Fonte: https://github.com/NORAVIS-CRM/noravis-brand (cada versão é uma etiqueta git, p. ex. v1.0.0). Os ficheiros são gerados por `npm run gerar` a partir de brand.json.
+
+## Essencial
+- Cor principal: #2848FF (azul). Texto: #101828. Fundo escuro: #0B0D17.
+- Tipografia: Inter (interface, site, e-mails). O lettering do logótipo é desenhado; nunca o recrie com texto.
+- Logótipo de produto (padrão B): símbolo + NORAVIS em azul + nome do produto no mesmo lettering, traço mais fino, em #101828 (fundo claro) ou #9DABFF (fundo escuro).
+- Ícone/favicon: símbolo branco em quadrado azul de cantos arredondados, igual em todas as aplicações.
+- Escrita: Português de Portugal (PT-PT). Direto, claro e útil. Frases curtas, verbos simples, sem jargão nem exageros.
+
+## Ficheiros
+- [brand.json](https://brand.noravis.pt/brand.json): regras, cores, tipografia, produtos.
+- [ficheiros.json](https://brand.noravis.pt/ficheiros.json): todos os ficheiros com SHA-256.
+- [tokens.css](https://brand.noravis.pt/marca/tokens.css): variáveis CSS.
+- NORAVIS CRM: [claro](https://brand.noravis.pt/produtos/crm/logotipo-claro.svg), [escuro](https://brand.noravis.pt/produtos/crm/logotipo-escuro.svg), [e-mail](https://brand.noravis.pt/produtos/crm/email.png)
+- NORAVIS OS: [claro](https://brand.noravis.pt/produtos/os/logotipo-claro.svg), [escuro](https://brand.noravis.pt/produtos/os/logotipo-escuro.svg), [e-mail](https://brand.noravis.pt/produtos/os/email.png)
+- Ícone: [SVG](https://brand.noravis.pt/marca/icone.svg), [ICO](https://brand.noravis.pt/marca/favicon.ico), [512 px](https://brand.noravis.pt/marca/icone-512.png)
+
+## Não fazer
+- Recriar o logótipo com uma fonte de texto.
+- Mudar as cores do símbolo, aplicar gradientes, sombras ou contornos.
+- Esticar, rodar ou deformar o símbolo ou o logótipo.
+- Usar o logótipo azul sobre fundos azuis ou fotografias com pouco contraste.
+- Usar outro azul que não #2848FF como cor principal.

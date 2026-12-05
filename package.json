@@ -1,0 +1,14 @@
+{
+  "name": "noravis-brand",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Marca NORAVIS: logótipos, produtos, cores, tipografia e manual.",
+  "type": "module",
+  "scripts": {
+    "gerar": "node gerar.mjs",
+    "verificar": "node gerar.mjs --verificar"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2"
+  }
+}
