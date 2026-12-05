@@ -9,6 +9,7 @@ Fonte: https://github.com/NORAVIS-CRM/noravis-brand (cada versão é uma etiquet
 - Tipografia: Inter (interface, site, e-mails). O lettering do logótipo é desenhado; nunca o recrie com texto.
 - Logótipo de produto (padrão B): símbolo + NORAVIS em azul + nome do produto no mesmo lettering, traço mais fino, em #101828 (fundo claro) ou #9DABFF (fundo escuro).
 - Ícone/favicon: símbolo branco em quadrado azul de cantos arredondados, igual em todas as aplicações.
+- Contacto oficial: hello@noravis.pt (sites, e-mails, documentos, rodapés).
 - Escrita: Português de Portugal (PT-PT). Direto, claro e útil. Frases curtas, verbos simples, sem jargão nem exageros.
 
 ## Ficheiros

@@ -79,6 +79,7 @@ Fonte: ${brand.empresa.repositorio} (cada versão é uma etiqueta git, p. ex. v$
 - Tipografia: Inter (interface, site, e-mails). O lettering do logótipo é desenhado; nunca o recrie com texto.
 - Logótipo de produto (padrão B): símbolo + NORAVIS em azul + nome do produto no mesmo lettering, traço mais fino, em ${brand.cores.tinta.hex} (fundo claro) ou ${brand.cores.azulNoEscuro.hex} (fundo escuro).
 - Ícone/favicon: símbolo branco em quadrado azul de cantos arredondados, igual em todas as aplicações.
+- Contacto oficial: ${brand.empresa.contacto} (sites, e-mails, documentos, rodapés).
 - Escrita: ${brand.escrita.lingua} ${brand.escrita.tom}
 
 ## Ficheiros
