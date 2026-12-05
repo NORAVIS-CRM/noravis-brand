@@ -14,6 +14,7 @@ Fonte única da marca NORAVIS e dos produtos (NORAVIS CRM, NORAVIS OS, …). O m
 | Tipografia | Inter. O lettering do logótipo é desenhado (traços SVG) e nunca é substituído por texto. |
 | Logótipo de produto (padrão B) | Símbolo + NORAVIS em azul + nome do produto no mesmo lettering, com traço mais fino: `#101828` em fundo claro, `#9DABFF` em fundo escuro. |
 | Ícone e favicon | Símbolo branco num quadrado azul de cantos arredondados (`marca/icone.svg`), igual em todas as aplicações. O produto distingue-se pelo nome. |
+| Contacto oficial | `hello@noravis.pt`, em todo o lado (sites, e-mails, documentos, rodapés, erros). Não divulgue caixas pessoais da equipa. |
 | Escrita | Português de Portugal. Direto, claro e útil. «NORAVIS» sempre em maiúsculas; produtos como «NORAVIS CRM». |
 
 ## Que ficheiro usar

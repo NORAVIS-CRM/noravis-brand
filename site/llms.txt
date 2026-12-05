@@ -1,8 +1,8 @@
 # Marca NORAVIS
 
-> Manual e ficheiros oficiais da marca NORAVIS e dos produtos NORAVIS CRM, NORAVIS OS. Versão 1.0.0.
+> Manual e ficheiros oficiais da marca NORAVIS e dos produtos NORAVIS CRM, NORAVIS OS. Versão 1.0.1.
 
-Fonte: https://github.com/NORAVIS-CRM/noravis-brand (cada versão é uma etiqueta git, p. ex. v1.0.0). Os ficheiros são gerados por `npm run gerar` a partir de brand.json.
+Fonte: https://github.com/NORAVIS-CRM/noravis-brand (cada versão é uma etiqueta git, p. ex. v1.0.1). Os ficheiros são gerados por `npm run gerar` a partir de brand.json.
 
 ## Essencial
 - Cor principal: #2848FF (azul). Texto: #101828. Fundo escuro: #0B0D17.

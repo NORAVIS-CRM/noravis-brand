@@ -1,42 +1,108 @@
 {
   "$comment": "Fonte única da marca NORAVIS. Edite aqui e corra `npm run gerar`; os ficheiros em marca/, produtos/ e site/ são gerados.",
-  "versao": "1.0.0",
+  "versao": "1.0.1",
   "empresa": {
     "nome": "NORAVIS",
     "assinatura": "Direto à solução.",
     "site": "https://noravis.pt",
     "manual": "https://brand.noravis.pt",
     "repositorio": "https://github.com/NORAVIS-CRM/noravis-brand",
-    "contacto": "sv@noravis.pt"
+    "contacto": "hello@noravis.pt"
   },
   "cores": {
-    "azul": { "hex": "#2848FF", "uso": "Cor oficial: símbolo, logótipo, botões principais, ligações e destaques." },
-    "azulEscuro": { "hex": "#1C37D6", "uso": "Estado «hover» e «pressionado» do azul." },
-    "azulSuave": { "hex": "#EEF1FF", "uso": "Fundos de destaque, etiquetas e seleção." },
-    "azulNoEscuro": { "hex": "#9DABFF", "uso": "Nome do produto e ligações sobre fundo escuro." },
-    "tinta": { "hex": "#101828", "uso": "Títulos e texto principal; nome do produto sobre fundo claro." },
-    "texto": { "hex": "#475467", "uso": "Texto corrido." },
-    "suave": { "hex": "#667085", "uso": "Texto secundário, legendas e rodapés." },
-    "linha": { "hex": "#E4E7EC", "uso": "Bordas e divisões." },
-    "fundo": { "hex": "#F2F4F7", "uso": "Fundo de páginas e e-mails." },
-    "noite": { "hex": "#0B0D17", "uso": "Fundo escuro da marca." },
-    "branco": { "hex": "#FFFFFF", "uso": "Cartões e símbolo sobre azul." }
+    "azul": {
+      "hex": "#2848FF",
+      "uso": "Cor oficial: símbolo, logótipo, botões principais, ligações e destaques."
+    },
+    "azulEscuro": {
+      "hex": "#1C37D6",
+      "uso": "Estado «hover» e «pressionado» do azul."
+    },
+    "azulSuave": {
+      "hex": "#EEF1FF",
+      "uso": "Fundos de destaque, etiquetas e seleção."
+    },
+    "azulNoEscuro": {
+      "hex": "#9DABFF",
+      "uso": "Nome do produto e ligações sobre fundo escuro."
+    },
+    "tinta": {
+      "hex": "#101828",
+      "uso": "Títulos e texto principal; nome do produto sobre fundo claro."
+    },
+    "texto": {
+      "hex": "#475467",
+      "uso": "Texto corrido."
+    },
+    "suave": {
+      "hex": "#667085",
+      "uso": "Texto secundário, legendas e rodapés."
+    },
+    "linha": {
+      "hex": "#E4E7EC",
+      "uso": "Bordas e divisões."
+    },
+    "fundo": {
+      "hex": "#F2F4F7",
+      "uso": "Fundo de páginas e e-mails."
+    },
+    "noite": {
+      "hex": "#0B0D17",
+      "uso": "Fundo escuro da marca."
+    },
+    "branco": {
+      "hex": "#FFFFFF",
+      "uso": "Cartões e símbolo sobre azul."
+    }
   },
   "tipografia": {
-    "principal": { "familia": "Inter", "pesos": [400, 500, 600, 700], "uso": "Interface, site, e-mails e documentos.", "alternativas": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif" },
-    "codigo": { "familia": "JetBrains Mono", "uso": "Códigos de acesso, referências e excertos técnicos." },
+    "principal": {
+      "familia": "Inter",
+      "pesos": [
+        400,
+        500,
+        600,
+        700
+      ],
+      "uso": "Interface, site, e-mails e documentos.",
+      "alternativas": "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif"
+    },
+    "codigo": {
+      "familia": "JetBrains Mono",
+      "uso": "Códigos de acesso, referências e excertos técnicos."
+    },
     "logotipo": "O lettering do logótipo é desenhado (traços vetoriais), não é uma fonte: nunca o substitua por texto."
   },
-  "forma": { "raio": { "pequeno": 8, "medio": 12, "grande": 16 }, "sombra": "0 1px 2px rgb(16 24 40 / 6%), 0 8px 24px -8px rgb(16 24 40 / 14%)" },
+  "forma": {
+    "raio": {
+      "pequeno": 8,
+      "medio": 12,
+      "grande": 16
+    },
+    "sombra": "0 1px 2px rgb(16 24 40 / 6%), 0 8px 24px -8px rgb(16 24 40 / 14%)"
+  },
   "logotipo": {
     "padrao": "B",
     "regra": "Símbolo + NORAVIS no azul oficial + nome do produto desenhado no mesmo lettering, com traço mais fino, em tinta (fundo claro) ou azulNoEscuro (fundo escuro).",
     "areaDeProtecao": "À volta do logótipo, deixe livre pelo menos a altura das letras.",
-    "tamanhoMinimo": { "ecra": "24 px de altura", "impressao": "8 mm de altura" }
+    "tamanhoMinimo": {
+      "ecra": "24 px de altura",
+      "impressao": "8 mm de altura"
+    }
   },
   "produtos": {
-    "crm": { "nome": "NORAVIS CRM", "palavra": "CRM", "descricao": "Contactos, vendas, conversas e automações num só lugar.", "dominio": "https://crm.noravis.pt" },
-    "os": { "nome": "NORAVIS OS", "palavra": "OS", "descricao": "Sistema operativo da NORAVIS.", "dominio": null }
+    "crm": {
+      "nome": "NORAVIS CRM",
+      "palavra": "CRM",
+      "descricao": "Contactos, vendas, conversas e automações num só lugar.",
+      "dominio": "https://crm.noravis.pt"
+    },
+    "os": {
+      "nome": "NORAVIS OS",
+      "palavra": "OS",
+      "descricao": "Sistema operativo da NORAVIS.",
+      "dominio": null
+    }
   },
   "escrita": {
     "lingua": "Português de Portugal (PT-PT).",
@@ -46,7 +112,8 @@
       "Botões dizem exatamente o que acontece («Guardar alterações», não «Submeter»).",
       "A mesma ação tem o mesmo nome em todo o percurso.",
       "Erros explicam o que aconteceu e como resolver, sem pedir desculpa.",
-      "Escreva sempre NORAVIS em maiúsculas; o produto como «NORAVIS CRM», «NORAVIS OS»."
+      "Escreva sempre NORAVIS em maiúsculas; o produto como «NORAVIS CRM», «NORAVIS OS».",
+      "O contacto oficial da NORAVIS é hello@noravis.pt: use-o em sites, e-mails, documentos, rodapés e mensagens de erro; não divulgue caixas pessoais da equipa."
     ]
   },
   "naoFazer": [
