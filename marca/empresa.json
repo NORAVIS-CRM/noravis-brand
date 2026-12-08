@@ -1,0 +1,38 @@
+{
+  "$comentario": "Gerado a partir de brand.json (v1.1.0). Não editar: mude brand.json no repositório da marca.",
+  "versao": "1.1.0",
+  "marca": "NORAVIS",
+  "site": "https://noravis.pt",
+  "tipo": "pessoa-singular",
+  "nome": "Miguel Loução Brandão",
+  "nif": "257221530",
+  "nifFormatado": "257 221 530",
+  "rotuloNif": "NIF",
+  "morada": {
+    "rua": "Rua Horta do Palácio, Edifício Palácio",
+    "codigoPostal": null,
+    "localidade": null,
+    "pais": "Portugal",
+    "linha": "Rua Horta do Palácio, Edifício Palácio, Portugal"
+  },
+  "iva": {
+    "regime": "isento",
+    "fundamento": "artigo 53.º do Código do IVA",
+    "texto": "Isento de IVA ao abrigo do artigo 53.º do Código do IVA."
+  },
+  "registoComercial": null,
+  "capitalSocial": null,
+  "contactos": {
+    "geral": "hello@noravis.pt",
+    "privacidade": "hello@noravis.pt"
+  },
+  "encarregadoProtecaoDados": null,
+  "consumidores": {
+    "livroReclamacoes": "https://www.livroreclamacoes.pt/Inicio/",
+    "resolucaoLitigios": {
+      "nome": "CNIACC – Centro Nacional de Informação e Arbitragem de Conflitos de Consumo",
+      "site": "https://www.cniacc.pt"
+    }
+  },
+  "identificacao": "NORAVIS é a marca comercial de Miguel Loução Brandão, NIF 257 221 530, com morada profissional em Rua Horta do Palácio, Edifício Palácio, Portugal."
+}

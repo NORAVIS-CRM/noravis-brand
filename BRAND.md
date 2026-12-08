@@ -28,6 +28,7 @@ Fonte única da marca NORAVIS e dos produtos (NORAVIS CRM, NORAVIS OS, …). O m
 | Ícone iOS / PWA | `marca/icone-180.png`, `marca/icone-192.png`, `marca/icone-512.png` |
 | Documentos e PDFs | `produtos/<id>/logotipo-preto.svg` ou `-claro.svg` |
 | Cores em CSS | `marca/tokens.css` (`--noravis-azul`, …) |
+| Quem presta o serviço (rodapés, privacidade, termos, contratos) | `marca/empresa.json` |
 
 ## Acrescentar um produto
 
@@ -35,6 +36,12 @@ Fonte única da marca NORAVIS e dos produtos (NORAVIS CRM, NORAVIS OS, …). O m
 2. Se a palavra tiver letras sem desenho, desenhe-as em `gerar.mjs` → `letras`, com o mesmo traço e a mesma altura (180).
 3. Corra `npm run gerar` e confira o manual em `site/index.html`.
 4. Suba a versão em `brand.json` e em `package.json`, faça commit e crie a etiqueta `vX.Y.Z`.
+
+## Quem presta o serviço
+
+Nome, NIF/NIPC, morada, regime de IVA e contactos do prestador escrevem-se só em `brand.json` → `empresa.entidade`. `npm run gerar` valida o NIF e gera `marca/empresa.json`, com os textos prontos (`identificacao`, `morada.linha`, `iva.texto`). O OS, o CRM e o noravis.pt sincronizam esse ficheiro e geram daí o rodapé, a privacidade e os termos: nunca escreva estes dados à mão numa aplicação.
+
+Ao mudar o prestador (por exemplo, ao constituir a empresa: `tipo` «sociedade», firma, NIPC, `registoComercial`, `capitalSocial`), suba a versão e atualize cada aplicação no seu PR. Nos termos, uma mudança de prestador é uma nova versão do contrato.
 
 ## Usar numa aplicação
 

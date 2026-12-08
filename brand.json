@@ -1,13 +1,43 @@
 {
   "$comment": "Fonte única da marca NORAVIS. Edite aqui e corra `npm run gerar`; os ficheiros em marca/, produtos/ e site/ são gerados.",
-  "versao": "1.0.1",
+  "versao": "1.1.0",
   "empresa": {
     "nome": "NORAVIS",
     "assinatura": "Direto à solução.",
     "site": "https://noravis.pt",
     "manual": "https://brand.noravis.pt",
     "repositorio": "https://github.com/NORAVIS-CRM/noravis-brand",
-    "contacto": "hello@noravis.pt"
+    "contacto": "hello@noravis.pt",
+    "entidade": {
+      "$comment": "Quem presta os serviços NORAVIS (sites, termos, privacidade, contratos). Gera marca/empresa.json, que as aplicações sincronizam. Ao constituir a empresa: tipo \"sociedade\", nome = firma, nif = NIPC, registoComercial e capitalSocial.",
+      "tipo": "pessoa-singular",
+      "nome": "Miguel Loução Brandão",
+      "nif": "257221530",
+      "morada": {
+        "rua": "Rua Horta do Palácio, Edifício Palácio",
+        "codigoPostal": null,
+        "localidade": null,
+        "pais": "Portugal"
+      },
+      "iva": {
+        "regime": "isento",
+        "fundamento": "artigo 53.º do Código do IVA"
+      },
+      "registoComercial": null,
+      "capitalSocial": null,
+      "contactos": {
+        "geral": "hello@noravis.pt",
+        "privacidade": "hello@noravis.pt"
+      },
+      "encarregadoProtecaoDados": null,
+      "consumidores": {
+        "livroReclamacoes": "https://www.livroreclamacoes.pt/Inicio/",
+        "resolucaoLitigios": {
+          "nome": "CNIACC – Centro Nacional de Informação e Arbitragem de Conflitos de Consumo",
+          "site": "https://www.cniacc.pt"
+        }
+      }
+    }
   },
   "cores": {
     "azul": {
