@@ -151,6 +151,48 @@ ${Object.entries(brand.cores).map(([k, v]) => `  --noravis-${k.replace(/[A-Z]/g,
 `)
 catalogo.tokens = 'marca/tokens.css'
 
+// Quem presta os serviços: as aplicações sincronizam marca/empresa.json e geram daí o rodapé, a privacidade e os termos.
+const entidade = brand.empresa.entidade
+function nifValido(n) {
+  if (!/^\d{9}$/.test(n)) return false
+  const soma = [...n.slice(0, 8)].reduce((t, d, i) => t + Number(d) * (9 - i), 0)
+  const controlo = 11 - (soma % 11)
+  return (controlo >= 10 ? 0 : controlo) === Number(n[8])
+}
+if (!['pessoa-singular', 'sociedade'].includes(entidade.tipo)) throw new Error('empresa.entidade.tipo: pessoa-singular ou sociedade')
+if (!entidade.nome || !nifValido(entidade.nif)) throw new Error('empresa.entidade: nome e NIF/NIPC válido são obrigatórios')
+if (entidade.tipo === 'sociedade' && (!entidade.registoComercial || !entidade.capitalSocial))
+  throw new Error('empresa.entidade: uma sociedade precisa de registoComercial e capitalSocial')
+const faltam = ['rua', 'codigoPostal', 'localidade', 'pais'].filter(k => !entidade.morada[k])
+if (faltam.length) console.warn(`Aviso: empresa.entidade.morada sem ${faltam.join(', ')}.`)
+const nifFormatado = entidade.nif.replace(/(\d{3})(\d{3})(\d{3})/, '$1 $2 $3')
+const m = entidade.morada
+const morada = [m.rua, [m.codigoPostal, m.localidade].filter(Boolean).join(' '), m.pais].filter(Boolean).join(', ')
+const sociedade = entidade.tipo === 'sociedade'
+const identificacao = sociedade
+  ? `${brand.empresa.nome} é a marca comercial de ${entidade.nome}, NIPC ${nifFormatado}, com sede em ${morada}, matriculada na ${entidade.registoComercial}, com o capital social de ${entidade.capitalSocial}.`
+  : `${brand.empresa.nome} é a marca comercial de ${entidade.nome}, NIF ${nifFormatado}, com morada profissional em ${morada}.`
+por('marca/empresa.json', JSON.stringify({
+  $comentario: `Gerado a partir de brand.json (v${brand.versao}). Não editar: mude brand.json no repositório da marca.`,
+  versao: brand.versao,
+  marca: brand.empresa.nome,
+  site: brand.empresa.site,
+  tipo: entidade.tipo,
+  nome: entidade.nome,
+  nif: entidade.nif,
+  nifFormatado,
+  rotuloNif: sociedade ? 'NIPC' : 'NIF',
+  morada: { ...m, linha: morada },
+  iva: { ...entidade.iva, texto: entidade.iva.regime === 'isento' ? `Isento de IVA ao abrigo do ${entidade.iva.fundamento}.` : `IVA à taxa legal em vigor.` },
+  registoComercial: entidade.registoComercial,
+  capitalSocial: entidade.capitalSocial,
+  contactos: entidade.contactos,
+  encarregadoProtecaoDados: entidade.encarregadoProtecaoDados,
+  consumidores: entidade.consumidores,
+  identificacao,
+}, null, 2) + '\n')
+catalogo.empresa = 'marca/empresa.json'
+
 // Os PNG/ICO podem variar uns bytes entre sistemas; na verificação usam-se os que estão no repositório
 // (os SVG de onde saem são verificados à risca).
 if (verificar) for (const f of [...ficheiros.keys()].filter(f => /\.(png|ico)$/.test(f)))
