@@ -3,9 +3,13 @@ on:
   pull_request:
   push:
     branches: [main]
+concurrency:
+  group: verificar-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 jobs:
   verificar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
