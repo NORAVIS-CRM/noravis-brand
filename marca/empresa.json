@@ -10,10 +10,10 @@
   "rotuloNif": "NIF",
   "morada": {
     "rua": "Rua Horta do Palácio, Edifício Palácio",
-    "codigoPostal": null,
-    "localidade": null,
+    "codigoPostal": "8500-512",
+    "localidade": "Portimão",
     "pais": "Portugal",
-    "linha": "Rua Horta do Palácio, Edifício Palácio, Portugal"
+    "linha": "Rua Horta do Palácio, Edifício Palácio, 8500-512 Portimão, Portugal"
   },
   "iva": {
     "regime": "isento",
@@ -28,11 +28,10 @@
   },
   "encarregadoProtecaoDados": null,
   "consumidores": {
-    "livroReclamacoes": "https://www.livroreclamacoes.pt/Inicio/",
     "resolucaoLitigios": {
       "nome": "CNIACC – Centro Nacional de Informação e Arbitragem de Conflitos de Consumo",
       "site": "https://www.cniacc.pt"
     }
   },
-  "identificacao": "NORAVIS é a marca comercial de Miguel Loução Brandão, NIF 257 221 530, com morada profissional em Rua Horta do Palácio, Edifício Palácio, Portugal."
+  "identificacao": "NORAVIS é a marca comercial de Miguel Loução Brandão, NIF 257 221 530, com morada profissional em Rua Horta do Palácio, Edifício Palácio, 8500-512 Portimão, Portugal."
 }

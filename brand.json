@@ -15,8 +15,8 @@
       "nif": "257221530",
       "morada": {
         "rua": "Rua Horta do Palácio, Edifício Palácio",
-        "codigoPostal": null,
-        "localidade": null,
+        "codigoPostal": "8500-512",
+        "localidade": "Portimão",
         "pais": "Portugal"
       },
       "iva": {
@@ -31,7 +31,6 @@
       },
       "encarregadoProtecaoDados": null,
       "consumidores": {
-        "livroReclamacoes": "https://www.livroreclamacoes.pt/Inicio/",
         "resolucaoLitigios": {
           "nome": "CNIACC – Centro Nacional de Informação e Arbitragem de Conflitos de Consumo",
           "site": "https://www.cniacc.pt"
